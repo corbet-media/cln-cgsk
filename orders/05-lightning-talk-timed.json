@@ -1,0 +1,47 @@
+{
+  "contract": 1,
+  "order": "01950000-0000-7000-8000-000000000c05",
+  "kind": "keynote.talk",
+  "brief": {
+    "title": "Five-minute lightning talk on lock contention",
+    "summary": "Strict auto-advancing five-minute lightning sequence.",
+    "speaker": "Ada",
+    "targetDurationMinutes": 5,
+    "segments": [
+      {
+        "id": "hook",
+        "title": "One mutex across twelve workers",
+        "role": "opening",
+        "lengthSeconds": 60,
+        "handoff": "auto-follow",
+        "screen": "slides",
+        "slideId": "slide-1"
+      },
+      {
+        "id": "fix",
+        "title": "Shard by worktree",
+        "role": "segment",
+        "lengthSeconds": 180,
+        "handoff": "auto-follow",
+        "screen": "slides",
+        "slideId": "slide-2",
+        "buildSteps": 3
+      },
+      {
+        "id": "result",
+        "title": "Zero queue wait",
+        "role": "close",
+        "lengthSeconds": 60,
+        "screen": "slides",
+        "slideId": "slide-3"
+      }
+    ],
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "engineers"
+    }
+  },
+  "requestedAt": "2026-12-28T10:20:00.000Z[UTC]"
+}

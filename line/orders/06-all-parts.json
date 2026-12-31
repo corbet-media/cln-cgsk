@@ -1,0 +1,87 @@
+{
+  "contract": 1,
+  "order": "01950200-0000-7000-8000-000000000006",
+  "kind": "keynote.talk",
+  "language": "en-GB",
+  "zone": "private",
+  "work": "line-all-parts",
+  "entries": {
+    "brand": "northline",
+    "keynote": "launch-stage",
+    "look": "slate-studio",
+    "deck": "briefing-16x9",
+    "outline": "problem-first",
+    "story": "craft-arc",
+    "voice": "ada",
+    "sound": "warm-chime",
+    "motion": "twos",
+    "tone": "crisp-tech"
+  },
+  "brief": {
+    "title": "Honest repair at Northline",
+    "summary": "All five contracted keynote parts joined onto one verified timeline.",
+    "storyPart": {
+      "role": "story",
+      "entries": { "brand": "northline", "story": "craft-arc", "tone": "crisp-tech" },
+      "brief": {
+        "title": "The cracked hearth stone",
+        "premise": "A baker hides a cracked stone until market eve forces an open rebuild."
+      }
+    },
+    "outlinePart": {
+      "role": "outline",
+      "entries": { "brand": "northline", "outline": "problem-first", "tone": "crisp-tech" },
+      "brief": {
+        "topic": "Problem first outline linking the hidden crack to open noon repair",
+        "title": "Honest repair at Northline"
+      }
+    },
+    "scriptPart": {
+      "role": "script",
+      "entries": { "brand": "northline", "tone": "crisp-tech" },
+      "brief": {
+        "topic": "Spoken keynote lines contrasting the hidden flaw with open repair"
+      }
+    },
+    "voicePart": {
+      "role": "voice",
+      "entries": { "brand": "northline", "voice": "ada", "tone": "crisp-tech" },
+      "brief": {
+        "title": "Honest repair voiceover"
+      }
+    },
+    "deckPart": {
+      "role": "deck",
+      "entries": { "brand": "northline", "look": "slate-studio", "deck": "briefing-16x9", "tone": "crisp-tech" },
+      "brief": {
+        "title": "Honest repair deck",
+        "summary": "Problem and remedy slides anchored to the keynote timeline."
+      }
+    },
+    "segments": [
+      {
+        "id": "problem",
+        "role": "problem",
+        "title": "Hidden seam before dawn",
+        "lengthSeconds": 30,
+        "screen": "slides",
+        "slideId": "problem"
+      },
+      {
+        "id": "remedy",
+        "role": "solution",
+        "title": "Open shutters at noon",
+        "lengthSeconds": 30,
+        "screen": "slides",
+        "slideId": "remedy"
+      }
+    ],
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  },
+  "requestedAt": "2026-12-29T12:00:00.000Z[UTC]"
+}

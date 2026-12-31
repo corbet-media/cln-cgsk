@@ -1,0 +1,27 @@
+contract = 1
+about = "Crisp slate light look tailored for 16:9 technical briefings."
+state = "agreed"
+
+[fields]
+brand = "northline"
+polarity = "light"
+ground = "#FFFFFF"
+surface = "#F8FAFC"
+surface-alt = "#F1F5F9"
+ink = "#0F172A"
+ink-muted = "#475569"
+accent = "#0369A1"
+accent-ink = "#FFFFFF"
+border = "#CBD5E1"
+contrast-min = 4.5
+display-face = ["Noto Sans", "sans-serif"]
+body-face = ["Noto Sans", "sans-serif"]
+mono-face = ["Noto Sans Mono", "monospace"]
+type-base = 24
+type-ratio = 1.25
+weight-display = 700
+weight-body = 400
+line-height = 1.35
+line-height-display = 1.15
+radius = 8
+border-width = 1

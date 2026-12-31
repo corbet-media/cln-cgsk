@@ -1,0 +1,46 @@
+{
+  "contract": 1,
+  "order": "01950000-0000-7000-8000-000000000c10",
+  "kind": "keynote.talk",
+  "brief": {
+    "title": "Quarterly reliability and latency review",
+    "summary": "Executive briefing pairing spoken narrative with slide build steps.",
+    "speaker": "Ada",
+    "date": "2026-12-28",
+    "segments": [
+      {
+        "id": "headline",
+        "title": "Median latency dropped forty percent",
+        "role": "opening",
+        "lengthSeconds": 60,
+        "handoff": "wait-cue",
+        "screen": "slides",
+        "slideId": "slide-headline",
+        "buildSteps": 2,
+        "notes": "Cite committed-tree measurements only."
+      },
+      {
+        "id": "next-quarter",
+        "title": "Priorities for Q1",
+        "role": "close",
+        "lengthSeconds": 60,
+        "screen": "slides",
+        "slideId": "slide-q1"
+      }
+    ],
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "leadership",
+      "thirdParty": [
+        {
+          "what": "Stage diagram icon set",
+          "license": "MIT",
+          "source": "internal-icons"
+        }
+      ]
+    }
+  },
+  "requestedAt": "2026-12-28T10:45:00.000Z[UTC]"
+}

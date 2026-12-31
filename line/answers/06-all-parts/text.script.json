@@ -1,0 +1,34 @@
+{
+  "contract": 1,
+  "title": "Honest repair at Northline",
+  "lines": [
+    {
+      "id": "line-1",
+      "speaker": "Ada",
+      "text": "Cold air slips through the hidden seam before dawn while six burnt loaves leave dark soot on the tray.",
+      "pauseBeforeMs": 0,
+      "pauseAfterMs": 300
+    },
+    {
+      "id": "line-2",
+      "speaker": "Ada",
+      "text": "Tomas spots the crack beside the ash pan and refuses to pass spoiled bread into the street market today.",
+      "pauseBeforeMs": 0,
+      "pauseAfterMs": 300
+    },
+    {
+      "id": "line-3",
+      "speaker": "Ada",
+      "text": "Mara unbolts the timber shutters at noon so everyone on the cobbles can see the hearth repair unfold cleanly.",
+      "pauseBeforeMs": 0,
+      "pauseAfterMs": 300
+    },
+    {
+      "id": "line-4",
+      "speaker": "Ada",
+      "text": "Together they lift the split brick with an iron chisel and bed fresh lime mortar before the afternoon fire.",
+      "pauseBeforeMs": 0,
+      "pauseAfterMs": 400
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "contract": 1,
+  "order": "01950000-0000-7000-8000-000000000c07",
+  "kind": "keynote.talk",
+  "brief": {
+    "title": "Panel on reproducible media tools",
+    "summary": "Moderated panel discussion with backdrop prompts and closing Q&A.",
+    "speaker": "Moderator, Ada, Berta, Claudia",
+    "segments": [
+      {
+        "id": "intro",
+        "title": "Panelist introductions",
+        "role": "opening",
+        "lengthSeconds": 60,
+        "handoff": "wait-cue",
+        "speakerPlace": "seated",
+        "screen": "slides",
+        "slideId": "panel-title"
+      },
+      {
+        "id": "roundtable",
+        "title": "Measuring quality without scores",
+        "role": "segment",
+        "lengthSeconds": 240,
+        "handoff": "wait-cue",
+        "speakerPlace": "seated",
+        "screen": "off"
+      },
+      {
+        "id": "qa",
+        "title": "Audience questions",
+        "role": "qa",
+        "lengthSeconds": 120,
+        "speakerPlace": "seated",
+        "screen": "off"
+      }
+    ],
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  },
+  "requestedAt": "2026-12-28T10:30:00.000Z[UTC]"
+}

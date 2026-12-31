@@ -1,0 +1,32 @@
+{
+  "contract": 1,
+  "query": { "kind": "keynote.talk" },
+  "loading": { "piece": "cdsa", "commit": "1111111111111111111111111111111111111111" },
+  "layers": [
+    { "kind": "own", "source": "cdsb", "commit": "2222222222222222222222222222222222222222" },
+    { "kind": "own", "source": "cdsk", "commit": "3333333333333333333333333333333333333333" },
+    { "kind": "own", "source": "cdsd", "commit": "4444444444444444444444444444444444444444" },
+    { "kind": "own", "source": "cdso", "commit": "5555555555555555555555555555555555555555" },
+    { "kind": "own", "source": "cdsv", "commit": "6666666666666666666666666666666666666666" },
+    { "kind": "own", "source": "cdsz", "commit": "7777777777777777777777777777777777777777" },
+    { "kind": "own", "source": "cdsm", "commit": "8888888888888888888888888888888888888888" },
+    { "kind": "own", "source": "cdss", "commit": "9999999999999999999999999999999999999999" },
+    { "kind": "own", "source": "cdst", "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" },
+    { "kind": "own", "source": "cdsl", "commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb" }
+  ],
+  "pieces": [
+    { "piece": "cdsb", "commit": "2222222222222222222222222222222222222222" },
+    { "piece": "cdsk", "commit": "3333333333333333333333333333333333333333" },
+    { "piece": "cdsd", "commit": "4444444444444444444444444444444444444444" },
+    { "piece": "cdso", "commit": "5555555555555555555555555555555555555555" },
+    { "piece": "cdsv", "commit": "6666666666666666666666666666666666666666" },
+    { "piece": "cdsz", "commit": "7777777777777777777777777777777777777777" },
+    { "piece": "cdsm", "commit": "8888888888888888888888888888888888888888" },
+    { "piece": "cdss", "commit": "9999999999999999999999999999999999999999" },
+    { "piece": "cdst", "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" },
+    { "piece": "cdsl", "commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb" }
+  ],
+  "rules": {},
+  "provenance": {},
+  "entries": {}
+}

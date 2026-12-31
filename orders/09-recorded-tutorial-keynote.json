@@ -1,0 +1,54 @@
+{
+  "contract": 1,
+  "order": "01950000-0000-7000-8000-000000000c09",
+  "kind": "keynote.talk",
+  "brief": {
+    "title": "Recorded developer walkthrough",
+    "summary": "On-camera product walkthrough with timed demo cues.",
+    "speaker": "Claudia",
+    "segments": [
+      {
+        "id": "overview",
+        "title": "Setting up the workspace",
+        "role": "opening",
+        "lengthSeconds": 45,
+        "handoff": "auto-follow",
+        "framing": "on-camera",
+        "screen": "slides",
+        "slideId": "intro-card"
+      },
+      {
+        "id": "live-walkthrough",
+        "title": "Running conform on orders",
+        "role": "demo",
+        "lengthSeconds": 90,
+        "framing": "picture-in-picture",
+        "screen": "demo",
+        "cueSync": "timed",
+        "cues": [
+          {
+            "id": "term-open",
+            "offsetMs": 0,
+            "slideId": "demo-screen",
+            "spokenCue": "Let us run conform directly from the test binary.",
+            "note": "Focus terminal window"
+          },
+          {
+            "id": "check-pass",
+            "offsetMs": 35000,
+            "slideId": "demo-screen",
+            "buildStep": 2,
+            "spokenCue": "Zero findings means every order stayed clean inside its store."
+          }
+        ]
+      }
+    ],
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "developers"
+    }
+  },
+  "requestedAt": "2026-12-28T10:40:00.000Z[UTC]"
+}

@@ -1,0 +1,24 @@
+contract = 1
+about = "Warm acoustic chimes bed for line audio checks."
+state = "draft"
+
+[fields]
+character = ["warm", "clear", "unhurried"]
+signature = "Resonant marimba and bell motif resolving cleanly."
+kind = "bed"
+origin = "acoustic"
+timbre = ["warm", "smooth"]
+attack = "immediate"
+release = "clean-stop"
+contour = "steady"
+density = "moderate"
+register = ["low", "mid"]
+tempo = 112
+meter = "4/4"
+groove = ["straight"]
+key = "D major"
+vocals = ["none"]
+space = "intimate"
+distance = "mid"
+loudness = -15.7
+dynamics = "controlled"

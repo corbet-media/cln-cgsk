@@ -1,0 +1,49 @@
+{
+  "contract": 1,
+  "order": "01950200-0000-7000-8000-000000000001",
+  "kind": "keynote.talk",
+  "zone": "private",
+  "work": "line-story-part",
+  "entries": {
+    "brand": "northline",
+    "story": "craft-arc",
+    "tone": "crisp-tech"
+  },
+  "brief": {
+    "title": "The cracked hearth stone keynote",
+    "summary": "A proud baker hides a cracked hearth stone until noon repair.",
+    "storyPart": {
+      "role": "story",
+      "entries": { "brand": "northline", "story": "craft-arc", "tone": "crisp-tech" },
+      "brief": {
+        "title": "The cracked hearth stone",
+        "premise": "A baker hides a cracked stone until market eve forces an open rebuild."
+      }
+    },
+    "segments": [
+      {
+        "id": "crack",
+        "title": "Scorched undersides before dawn",
+        "lengthSeconds": 30,
+        "lines": [
+          { "speaker": "Ada", "text": "Cold air slips through the dark seam beneath the loaves." }
+        ]
+      },
+      {
+        "id": "rebuild",
+        "title": "Open shutters at noon",
+        "lengthSeconds": 30,
+        "lines": [
+          { "speaker": "Ada", "text": "Mara unbolts the street shutters and calls Tomas forward." }
+        ]
+      }
+    ],
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  },
+  "requestedAt": "2026-12-29T12:00:00.000Z[UTC]"
+}

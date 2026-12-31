@@ -1,0 +1,36 @@
+{
+  "contract": 1,
+  "order": "01950200-0000-7000-8000-000000000005",
+  "kind": "keynote.talk",
+  "language": "en-GB",
+  "work": "line-deck-part",
+  "entries": {
+    "brand": "northline",
+    "look": "slate-studio",
+    "deck": "briefing-16x9",
+    "tone": "crisp-tech"
+  },
+  "brief": {
+    "title": "Atomic staging slides keynote",
+    "summary": "Keynote talk projecting slide decks rendered by deck.slides.",
+    "deckPart": {
+      "role": "deck",
+      "entries": { "brand": "northline", "look": "slate-studio", "deck": "briefing-16x9", "tone": "crisp-tech" },
+      "brief": {
+        "title": "Atomic staging slides",
+        "summary": "Two concise slides for the Northline stage briefing."
+      }
+    },
+    "segments": [
+      { "id": "opening", "title": "Parallel lock contention", "lengthSeconds": 30, "screen": "slides", "slideId": "opening" },
+      { "id": "remedy", "title": "Atomic file rename", "lengthSeconds": 30, "screen": "slides", "slideId": "remedy" }
+    ],
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  },
+  "requestedAt": "2026-12-29T12:00:00.000Z[UTC]"
+}

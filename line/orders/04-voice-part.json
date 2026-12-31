@@ -1,0 +1,41 @@
+{
+  "contract": 1,
+  "order": "01950200-0000-7000-8000-000000000004",
+  "kind": "keynote.talk",
+  "language": "en-GB",
+  "zone": "private",
+  "work": "line-voice-part",
+  "entries": {
+    "brand": "northline",
+    "voice": "ada",
+    "tone": "clear"
+  },
+  "brief": {
+    "title": "Northline studio greeting keynote",
+    "summary": "Voiceover-backed single-segment keynote talk.",
+    "voicePart": {
+      "role": "voice",
+      "entries": { "brand": "northline", "voice": "ada", "tone": "clear" },
+      "brief": {
+        "title": "Northline studio greeting",
+        "text": "Northline Press inspects every sheet before dispatch."
+      }
+    },
+    "segments": [
+      {
+        "id": "greeting",
+        "title": "Studio greeting",
+        "lines": [
+          { "speaker": "Ada", "text": "Northline Press inspects every sheet before dispatch." }
+        ]
+      }
+    ],
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  },
+  "requestedAt": "2026-12-29T12:00:00.000Z[UTC]"
+}

@@ -1,0 +1,84 @@
+contract = 1
+
+[category.keynote]
+character = "Carries keynote character adjectives into staging metadata and timeline notes."
+signature = "Carries the defining staging move or dramatic habit into timeline staging metadata."
+never = "Carries forbidden stage and slide habits into timeline constraints."
+cast = "Sets speaker lineup mode (solo, dialogue, ensemble, panel) on timeline staging."
+duration = "Sets target total keynote runtime in minutes and checks k.timing (keynote.duration)."
+speaker-place = "Sets default speaker physical blocking (open-stage, anchored, seated, lectern); reported in notFollowed when framing is off-camera."
+framing = "Sets default speaker visibility and framing (stage-view, on-camera, picture-in-picture, off-camera)."
+visual-channel = "Controls screen/deck role (none, backdrop, co-lead, full-screen) and whether slide cues are emitted."
+advance = "Sets timeline cue advance mode (cued, timed, hybrid) and default segment handoffs."
+turn-style = "Punctuates major segment shifts (seamless, beat-pause, sting, spoken-bridge) in transition cues."
+prompting = "Selects presenter prompt payload per segment (none, timer-only, cue-card, speaker-notes, scripted, in-ear)."
+audience-turn = "Schedules audience interaction windows (none, qa-end, woven) on timeline segments."
+outline = "Resolves nested cdso outline entry and forwards it when contracting outline.plan."
+story = "Resolves nested cdss story entry and forwards it when contracting story.arc."
+deck = "Forwards referenced cdsd deck entry to deck.slides; reported in notFollowed when visual-channel is none."
+motion = "Resolves nested cdsm motion entry for transition cues and build steps."
+sound = "Resolves nested cdsz sound entry for transition sting cues."
+voice = "Resolves nested cdsv voice entry and forwards it when contracting audio.voiceover."
+tone = "Resolves nested cdst tone entry and forwards it when contracting text.script."
+role = "Assigns segment timeline role (walk-in, opening, segment, demo, film, interlude, reveal, qa, close, walk-out)."
+length = "Sets planned segment duration in seconds and checks k.timing (keynote.length)."
+pre-wait = "Sets pre-action hold in seconds before segment main action and checks k.timing (keynote.pre-wait)."
+post-wait = "Sets start-to-start overlap delay in seconds on auto-continue segments and checks k.timing (keynote.post-wait)."
+handoff = "Sets segment handoff mode (wait-cue, auto-follow, auto-continue) between timeline parts."
+screen = "Sets per-segment display state (off, slides, demo, film)."
+part-speaker-place = "Overrides speaker physical blocking on matching timeline segment; reported in notFollowed when off-camera."
+part-framing = "Overrides speaker visibility and framing on matching timeline segment."
+intensity = "Sets dynamic pacing/intensity tag (still, steady, rising, peak, falling) per segment."
+cue-sync = "Controls intra-segment cue alignment (parallel, stepped, timed)."
+part-deck = "Records per-segment cdsd deck override and forwards it when contracting deck.slides."
+part-story = "Records per-segment cdss story override on matching timeline segment."
+part-motion = "Records per-segment cdsm motion override on matching timeline segment."
+part-sound = "Records per-segment cdsz sound cue override on matching timeline segment."
+part-voice = "Records per-segment cdsv voice override and forwards it when contracting audio.voiceover."
+part-tone = "Records per-segment cdst tone override and forwards it when contracting text.script."
+trigger = "Sets spoken cue word, action, or clock trigger firing the segment."
+
+[category.brand]
+display-name = "Records full brand display name in keynote imprint metadata and checks k.brand_text."
+slogan = "Records recurring brand slogan in keynote imprint metadata and checks k.brand_text."
+short-name = "Records compact brand short name in keynote imprint metadata and checks k.brand_text."
+
+[category.deck]
+max-lines = "Caps cue/bullet lines per slide and checks k.deck_budget when measured slide content exists."
+words-per-line = "Caps words per cue line and checks k.deck_budget when measured slide content exists."
+max-text-run = "Caps consecutive text-only slides before a visual/pause and checks k.deck_budget when measured slide content exists."
+stepping = "Controls slide build-step generation (whole, fixed-steps, reflow-steps) and build-step marks."
+
+[category.outline]
+unit = "Follows seconds, words, or slides for budget measurement; reports pages in notFollowed."
+size = "Sets whole-talk budget range in outline.unit and checks k.outline_size."
+role = "Assigns structural move role to matching timeline segments."
+mode = "Assigns dominant delivery mode to matching timeline segments."
+part-size = "Sets per-part budget range in outline.unit and checks k.outline_size."
+share = "Sets target percentage share per matching segment and checks k.outline_size."
+level = "Maps outline nesting depth to timeline segments and checks k.outline_size."
+transition = "Records inter-segment transition cue (direct, signpost, preview, recap, contrast, pause)."
+
+[category.story]
+turn = "Maps story beat turns (e.g. climax -> peak) onto segment intensity when unset."
+feel = "Carries beat emotional feel onto derived segment notes."
+
+[category.voice]
+languages = "Sets primary spoken language fallback when order.language and tone.language-tag are unset."
+pace = "Sets spoken articulation rate (WPM) >= 40 used to time script lines when audio.voiceover duration is absent."
+pauses = "Sets phrase-end pause duration (tight, natural, measured, long) when timing spoken lines."
+
+[category.sound]
+kind = "Sets sound cue role (music, bed, stinger, logo, effect, ui, ambience) on sting transition cues."
+duration = "Sets target sound cue duration range in seconds for sting transition cue timing."
+
+[category.motion]
+reveal = "Sets element/build reveal modes (cut, fade, slide, scale, mask, draw) on build-step cues."
+stagger = "Sets delay step in ms between sequential build-step cues."
+transition = "Sets segment-to-segment visual transition style on slide cues."
+audio-sync = "Controls alignment mode between slide/build cues and spoken lines (speech-paced vs fixed grid)."
+
+[category.tone]
+language-tag = "Sets default BCP 47 language tag when order.language is unset."
+prefer-words = "Applies avoid -> prefer word swaps to generated titles, summaries, and cue labels."
+heading-case = "Applies sentence, title-ap, title-chicago, or upper casing to talk and segment titles."

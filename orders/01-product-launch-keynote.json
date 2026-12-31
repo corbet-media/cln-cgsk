@@ -1,0 +1,67 @@
+{
+  "contract": 1,
+  "order": "01950000-0000-7000-8000-000000000c01",
+  "kind": "keynote.talk",
+  "brief": {
+    "title": "Shipping deterministic media pipelines",
+    "subtitle": "One order, one chain, reproducible parts",
+    "summary": "Product launch keynote with blackout reveal, live demo, and closing takeaway.",
+    "occasion": "Winter Release",
+    "venue": "Main Hall",
+    "speaker": "Ada",
+    "date": "2026-12-28",
+    "targetDurationMinutes": 4,
+    "segments": [
+      {
+        "id": "opening",
+        "title": "Why silent retries corrupt work",
+        "role": "opening",
+        "lengthSeconds": 60,
+        "preWaitSeconds": 2,
+        "handoff": "wait-cue",
+        "screen": "off",
+        "intensity": "steady",
+        "cueSync": "parallel",
+        "trigger": "house lights dim; speaker takes mark",
+        "lines": [
+          { "speaker": "Ada", "text": "Every silent retry hides the moment a pipeline lost track." }
+        ]
+      },
+      {
+        "id": "demo-reveal",
+        "title": "Tracing a single changed part",
+        "role": "demo",
+        "lengthSeconds": 120,
+        "preWaitSeconds": 2,
+        "postWaitSeconds": 115,
+        "handoff": "auto-continue",
+        "screen": "demo",
+        "framing": "picture-in-picture",
+        "intensity": "peak",
+        "cueSync": "timed",
+        "slideId": "slide-demo",
+        "buildSteps": 2,
+        "lines": [
+          { "speaker": "Ada", "text": "Watch one voiceover mark change while every slide stays put." }
+        ]
+      },
+      {
+        "id": "close",
+        "title": "One rule for every factory",
+        "role": "close",
+        "lengthSeconds": 60,
+        "screen": "slides",
+        "slideId": "slide-close",
+        "intensity": "falling",
+        "cueSync": "parallel"
+      }
+    ],
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  },
+  "requestedAt": "2026-12-28T10:00:00.000Z[UTC]"
+}

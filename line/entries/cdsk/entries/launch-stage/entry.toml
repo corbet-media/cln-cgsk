@@ -1,0 +1,21 @@
+contract = 1
+about = "Stage keynote composing Northline line parts."
+state = "draft"
+
+[fields]
+character = ["focused", "direct"]
+cast = "solo"
+speaker-place = "open-stage"
+framing = "stage-view"
+visual-channel = "backdrop"
+advance = "hybrid"
+turn-style = "sting"
+prompting = "cue-card"
+audience-turn = "none"
+outline = "problem-first"
+story = "craft-arc"
+deck = "briefing-16x9"
+motion = "twos"
+sound = "warm-chime"
+voice = "ada"
+tone = "crisp-tech"

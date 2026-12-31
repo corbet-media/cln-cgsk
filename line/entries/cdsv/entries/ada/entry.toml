@@ -1,0 +1,21 @@
+contract = 1
+about = "Calm technical narrator voice for line audio checks."
+state = "draft"
+
+[fields]
+character = ["calm", "warm", "unhurried"]
+signature = "Warm chest timbre with unhurried downward endings before numbers."
+never = ["never uptalk", "never ad-read hype"]
+languages = ["en-GB"]
+accent = "Neutral non-regional British"
+gender = "female"
+age = 34
+timbre = ["warm"]
+phonation = ["clean"]
+pauses = "measured"
+intonation = "grounded"
+articulation = "crisp"
+effort = "soft"
+breath = "subtle"
+delivery-mode = "narration"
+mood = "calm"

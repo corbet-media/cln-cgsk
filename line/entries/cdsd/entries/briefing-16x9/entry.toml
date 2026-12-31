@@ -1,0 +1,29 @@
+contract = 1
+about = "Standard 16:9 performed briefing deck."
+state = "agreed"
+
+[fields]
+delivery = "performed"
+aspect = "16:9"
+look = "slate-studio"
+polarity = "light"
+title-role = "action"
+whitespace = 32
+margin-x = 6
+margin-y = 7
+alignment = "top-start"
+media-fit = "split"
+accent-use = "structural"
+max-lines = 8
+words-per-line = 14
+max-text-run = 4
+slide-focus = "grouped"
+min-body-size = 2.0
+title-to-body = 1.75
+overflow = "refuse"
+chrome = ["deck-title", "slide-number", "takeaway", "progress"]
+bare-kinds = ["cover", "end", "statement"]
+mark-placement = "bookends"
+list-style = "cards"
+stepping = "fixed-steps"
+notes = "cues"

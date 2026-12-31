@@ -1,0 +1,643 @@
+{
+  "$defs": {
+    "BriefMoney": {
+      "additionalProperties": false,
+      "description": "Optional spending share handed down to a contracted part.",
+      "properties": {
+        "amount": {
+          "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$",
+          "type": "string"
+        },
+        "currency": {
+          "pattern": "^[A-Z]{3}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "amount",
+        "currency"
+      ],
+      "type": "object"
+    },
+    "BriefRights": {
+      "additionalProperties": false,
+      "description": "Rights carried into `CreationInfo.rights`, stated explicitly by whoever orders.",
+      "properties": {
+        "audience": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "holder": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "license": {
+          "description": "An SPDX licence expression.",
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "territories": {
+          "description": "ISO 3166-1 alpha-2 codes, or `001` for the world.",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "thirdParty": {
+          "items": {
+            "$ref": "#/$defs/BriefThirdParty"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "holder",
+        "license",
+        "territories",
+        "audience"
+      ],
+      "type": "object"
+    },
+    "BriefThirdParty": {
+      "additionalProperties": false,
+      "description": "Third-party rights entry declared on the brief.",
+      "properties": {
+        "license": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "source": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "what": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        }
+      },
+      "required": [
+        "what",
+        "license",
+        "source"
+      ],
+      "type": "object"
+    },
+    "CueSpec": {
+      "additionalProperties": false,
+      "description": "Explicit stage, slide, build-step, sound, or motion cue inside a segment.",
+      "properties": {
+        "buildStep": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "id": {
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "type": "string"
+        },
+        "motionCue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "offsetMs": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "slideId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "soundCue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "spokenCue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "type": "object"
+    },
+    "CueSyncMode": {
+      "description": "How cues synchronize inside a segment (`cdsk.cue-sync`).",
+      "enum": [
+        "parallel",
+        "stepped",
+        "timed"
+      ],
+      "type": "string"
+    },
+    "HandoffMode": {
+      "description": "How one timeline segment hands control to the next segment (`cdsk.handoff`).",
+      "enum": [
+        "wait-cue",
+        "auto-follow",
+        "auto-continue"
+      ],
+      "type": "string"
+    },
+    "PartSpec": {
+      "additionalProperties": false,
+      "description": "Contracted child part (`story.arc`, `outline.plan`, `text.script`, `audio.voiceover`, `deck.slides`).",
+      "properties": {
+        "brief": {
+          "additionalProperties": true,
+          "default": {},
+          "type": "object"
+        },
+        "entries": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "type": "object"
+        },
+        "model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "optional": {
+          "default": false,
+          "type": "boolean"
+        },
+        "role": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "rough": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "share": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BriefMoney"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tier": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "words": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "role"
+      ],
+      "type": "object"
+    },
+    "SegmentSpec": {
+      "additionalProperties": false,
+      "description": "One segment or cue group on the keynote timeline.",
+      "properties": {
+        "buildSteps": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "cueSync": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CueSyncMode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cues": {
+          "items": {
+            "$ref": "#/$defs/CueSpec"
+          },
+          "type": "array"
+        },
+        "deckInput": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "deckPart": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PartSpec"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "framing": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "handoff": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/HandoffMode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "id": {
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "type": "string"
+        },
+        "intensity": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lengthSeconds": {
+          "format": "double",
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "lines": {
+          "items": {
+            "$ref": "#/$defs/SpokenLineSpec"
+          },
+          "type": "array"
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "postWaitSeconds": {
+          "format": "double",
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "preWaitSeconds": {
+          "format": "double",
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "role": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "screen": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scriptInput": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scriptPart": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PartSpec"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "slideId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "speaker": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "speakerPlace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "title": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "trigger": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "voiceInput": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "voicePart": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PartSpec"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "title"
+      ],
+      "type": "object"
+    },
+    "SpokenLineSpec": {
+      "additionalProperties": false,
+      "description": "Spoken line carried inline on a segment when not using a `scriptPart` or `voicePart`.",
+      "properties": {
+        "buildStep": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "durationMs": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "pauseAfterMs": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "pauseBeforeMs": {
+          "format": "uint64",
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "slideId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "speaker": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "text": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        }
+      },
+      "required": [
+        "speaker",
+        "text"
+      ],
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Order brief for `keynote.talk`.",
+  "properties": {
+    "alt": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "deckInput": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "deckPart": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PartSpec"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "occasion": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "outlineInput": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "outlinePart": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PartSpec"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "people": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "rights": {
+      "$ref": "#/$defs/BriefRights"
+    },
+    "scriptInput": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "scriptPart": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PartSpec"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "segments": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/SegmentSpec"
+      },
+      "type": "array"
+    },
+    "speaker": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "storyInput": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "storyPart": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PartSpec"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "subtitle": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "summary": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    },
+    "targetDurationMinutes": {
+      "format": "double",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "title": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    },
+    "venue": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "voiceInput": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "voicePart": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PartSpec"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "title",
+    "summary",
+    "rights"
+  ],
+  "title": "KeynoteBrief",
+  "type": "object"
+}

@@ -1,0 +1,5 @@
+contract = 1
+
+[kind."keynote.talk"]
+tool = "own"
+reason = "Deterministic Rust timeline joiner emitting timeline.json and exact slide/build-step time marks"

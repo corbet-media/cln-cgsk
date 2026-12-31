@@ -1,0 +1,34 @@
+{
+  "contract": 1,
+  "order": "01950200-0000-7000-8000-000000000003",
+  "kind": "keynote.talk",
+  "language": "en-GB",
+  "zone": "private",
+  "work": "line-script-part",
+  "entries": {
+    "brand": "northline",
+    "tone": "clear"
+  },
+  "brief": {
+    "title": "Northline Press map delivery",
+    "summary": "Spoken briefing on map sheet quality checks and lock handling.",
+    "scriptPart": {
+      "role": "script",
+      "entries": { "brand": "northline", "tone": "clear" },
+      "brief": {
+        "topic": "Northline Press map delivery quality checks"
+      }
+    },
+    "segments": [
+      { "id": "opening", "title": "Sheet inspection", "lengthSeconds": 25 },
+      { "id": "closing", "title": "Safe batch waits", "lengthSeconds": 25 }
+    ],
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  },
+  "requestedAt": "2026-12-29T12:00:00.000Z[UTC]"
+}

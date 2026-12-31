@@ -1,0 +1,53 @@
+{
+  "contract": 1,
+  "order": "01950200-0000-7000-8000-000000000007",
+  "kind": "keynote.talk",
+  "language": "en-GB",
+  "zone": "private",
+  "work": "line-voice-and-deck-parts",
+  "entries": {
+    "brand": "northline",
+    "look": "slate-studio",
+    "deck": "briefing-16x9",
+    "voice": "ada",
+    "tone": "crisp-tech"
+  },
+  "brief": {
+    "title": "Stage slides and voiceover together",
+    "summary": "Combines audio.voiceover and deck.slides side by side in one keynote timeline.",
+    "voicePart": {
+      "role": "voice",
+      "entries": { "brand": "northline", "voice": "ada", "tone": "crisp-tech" },
+      "brief": {
+        "title": "Stage greeting audio",
+        "text": "Northline Press checks every contour plate before binding."
+      }
+    },
+    "deckPart": {
+      "role": "deck",
+      "entries": { "brand": "northline", "look": "slate-studio", "deck": "briefing-16x9", "tone": "crisp-tech" },
+      "brief": {
+        "title": "Stage slides and voiceover",
+        "summary": "Single stage slide synchronized with voiceover duration."
+      }
+    },
+    "segments": [
+      {
+        "id": "opening",
+        "title": "Contour plate check",
+        "screen": "slides",
+        "slideId": "opening",
+        "lines": [
+          { "speaker": "Ada", "text": "Northline Press checks every contour plate before binding." }
+        ]
+      }
+    ],
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  },
+  "requestedAt": "2026-12-29T12:00:00.000Z[UTC]"
+}

@@ -1,0 +1,17 @@
+{
+  "contract": 1,
+  "order": "01950000-0000-7000-8000-000000000c03",
+  "kind": "keynote.talk",
+  "rough": true,
+  "brief": {
+    "title": "Winter storage migration keynote",
+    "summary": "Rough timeline skeleton establishing opening, body, and closing marks before parts are commissioned.",
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "internal"
+    }
+  },
+  "requestedAt": "2026-12-28T10:10:00.000Z[UTC]"
+}

@@ -1,0 +1,27 @@
+{
+  "contract": 1,
+  "title": "Northline Press map delivery",
+  "lines": [
+    {
+      "id": "line-1",
+      "speaker": "Ada",
+      "text": "Northline Press prepares every contour sheet with a steady quality check.",
+      "pauseBeforeMs": 0,
+      "pauseAfterMs": 350
+    },
+    {
+      "id": "line-2",
+      "speaker": "Ada",
+      "text": "We read your stored order first so the export step stays predictable across repeat runs today.",
+      "pauseBeforeMs": 0,
+      "pauseAfterMs": 400
+    },
+    {
+      "id": "line-3",
+      "speaker": "Ada",
+      "text": "When any lock note appears in the build folder, you finish waiting before starting the next print batch.",
+      "pauseBeforeMs": 0,
+      "pauseAfterMs": 500
+    }
+  ]
+}

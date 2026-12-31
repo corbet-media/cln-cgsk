@@ -1,0 +1,52 @@
+{
+  "contract": 1,
+  "order": "01950200-0000-7000-8000-000000000002",
+  "kind": "keynote.talk",
+  "language": "en-GB",
+  "zone": "public",
+  "work": "line-outline-part",
+  "entries": {
+    "brand": "northline",
+    "outline": "problem-first",
+    "tone": "clear"
+  },
+  "brief": {
+    "title": "Map cache locking fix",
+    "summary": "Keynote talk explaining the stale lock fault and atomic rename repair.",
+    "outlinePart": {
+      "role": "outline",
+      "entries": { "brand": "northline", "outline": "problem-first", "tone": "clear" },
+      "brief": {
+        "topic": "Northline Press release note outline on map cache locking",
+        "title": "Map cache locking fix"
+      }
+    },
+    "segments": [
+      {
+        "id": "problem",
+        "role": "problem",
+        "title": "Blocked cache write",
+        "lengthSeconds": 30,
+        "lines": [
+          { "speaker": "Ada", "text": "Two writers race on the same map tile cache path and stall before exporting finished sheets today." }
+        ]
+      },
+      {
+        "id": "remedy",
+        "role": "solution",
+        "title": "Atomic temporary rename",
+        "lengthSeconds": 30,
+        "lines": [
+          { "speaker": "Ada", "text": "Each worker stages complete bytes in a private temporary file first, then runs an atomic rename into place." }
+        ]
+      }
+    ],
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  },
+  "requestedAt": "2026-12-29T12:00:00.000Z[UTC]"
+}

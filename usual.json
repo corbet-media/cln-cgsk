@@ -1,0 +1,202 @@
+{
+  "usual": {
+    "deck": {
+      "accent-use": "focal-only",
+      "alignment": "by-kind",
+      "aspect": "16:9",
+      "bare-kinds": [
+        "cover",
+        "statement",
+        "end"
+      ],
+      "body-size": 4.4,
+      "chrome": [
+        "slide-number"
+      ],
+      "delivery": "performed",
+      "list-style": "plain",
+      "margin-x": 6,
+      "margin-y": 6,
+      "mark-placement": "bookends",
+      "max-lines": 5,
+      "max-text-run": 2,
+      "media-fit": "mixed",
+      "min-body-size": 2.5,
+      "notes": "cues",
+      "overflow": "refuse",
+      "polarity": "dark",
+      "slide-focus": "strict",
+      "slide-kinds": [
+        "cover",
+        "statement",
+        "image",
+        "chart",
+        "end"
+      ],
+      "stepping": "fixed-steps",
+      "title-role": "cue",
+      "title-to-body": 1.8,
+      "whitespace": 35,
+      "words-per-line": 6
+    },
+    "keynote": {
+      "advance": "hybrid",
+      "audience-turn": "none",
+      "cast": "solo",
+      "framing": "stage-view",
+      "prompting": "cue-card",
+      "speaker-place": "open-stage",
+      "turn-style": "beat-pause",
+      "visual-channel": "backdrop"
+    },
+    "look": {
+      "accent": "#1d4ed8",
+      "accent-ink": "#ffffff",
+      "body-face": [
+        "Noto Sans",
+        "sans-serif"
+      ],
+      "border": "#64748b",
+      "border-style": "solid",
+      "border-width": 1,
+      "contrast-min": 4.5,
+      "danger": "#7f1d1d",
+      "display-face": [
+        "Noto Sans",
+        "sans-serif"
+      ],
+      "elevation": "hairline",
+      "ground": "#ffffff",
+      "info": "#0369a1",
+      "ink": "#0f172a",
+      "ink-muted": "#475569",
+      "line-height": 1.45,
+      "line-height-display": 1.2,
+      "mono-face": [
+        "Noto Sans Mono",
+        "monospace"
+      ],
+      "palette": [
+        "#2563eb",
+        "#d97706",
+        "#115e59",
+        "#581c87"
+      ],
+      "pattern": "none",
+      "polarity": "light",
+      "radius": 4,
+      "space-base": 8,
+      "space-steps": [
+        0.5,
+        1,
+        1.5,
+        2,
+        3,
+        4,
+        6
+      ],
+      "success": "#0f766e",
+      "surface": "#f8fafc",
+      "surface-alt": "#f1f5f9",
+      "tracking-display": 0,
+      "type-base": 16,
+      "type-ratio": 1.25,
+      "warning": "#b45309",
+      "weight-body": 400,
+      "weight-display": 700
+    },
+    "motion": {
+      "anticipation": "none",
+      "audio-sync": "speech-paced",
+      "cadence": "ones",
+      "camera-move": [
+        "static"
+      ],
+      "camera-pace": "measured",
+      "cut-rhythm": "varied",
+      "easing": "ease-out",
+      "loop": "once",
+      "motion-pace": "measured",
+      "move-duration": [
+        180,
+        280
+      ],
+      "overshoot": "none",
+      "path": [
+        "linear"
+      ],
+      "reveal": [
+        "fade"
+      ],
+      "secondary-motion": [
+        "none"
+      ],
+      "shot-duration": [
+        3,
+        6
+      ],
+      "squash-stretch": "none",
+      "stagger": 120,
+      "steadiness": "rigid",
+      "stillness": "dominant",
+      "time-scale": "real-time",
+      "transition": "cut",
+      "weight": "balanced"
+    },
+    "outline": {
+      "aim": "inform",
+      "flow": "linear",
+      "progression": "answer-first",
+      "unit": "seconds"
+    },
+    "sound": {
+      "attack": "gentle",
+      "density": "moderate",
+      "distance": "close",
+      "dynamics": "controlled",
+      "kind": "stinger",
+      "origin": "acoustic",
+      "release": "ring-out",
+      "space": "hall",
+      "stereo-width": "mono"
+    },
+    "story": {
+      "arc": "problem-transformation",
+      "chronology": "linear",
+      "ending": "resolved",
+      "focalization": "external",
+      "grounding": "factual",
+      "narrator": "outside",
+      "opening": "inside-action"
+    },
+    "voice": {
+      "delivery-mode": "presentation",
+      "effort": "projected",
+      "mood": "calm",
+      "pace": 145,
+      "pauses": "measured"
+    }
+  },
+  "usualDark": {
+    "look": {
+      "accent": "#38bdf8",
+      "accent-ink": "#0f172a",
+      "border": "#7c8ba1",
+      "danger": "#f87171",
+      "ground": "#0f172a",
+      "info": "#7dd3fc",
+      "ink": "#f8fafc",
+      "ink-muted": "#94a3b8",
+      "palette": [
+        "#3ca6e0",
+        "#eeda38",
+        "#f6ac18",
+        "#ba6892"
+      ],
+      "success": "#2dd4bf",
+      "surface": "#1e293b",
+      "surface-alt": "#172033",
+      "warning": "#fbbf24"
+    }
+  }
+}

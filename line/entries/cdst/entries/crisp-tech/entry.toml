@@ -1,0 +1,13 @@
+contract = 1
+about = "Direct British-English technical prose tone."
+state = "agreed"
+
+[fields]
+language-tag = "en-GB"
+written-for = "spoken"
+grammatical-voice = "active"
+contractions = "allowed"
+prefer-words = ["utilize -> use", "execute -> run"]
+heading-case = "sentence"
+exclamation-marks = "never"
+emoji = "never"

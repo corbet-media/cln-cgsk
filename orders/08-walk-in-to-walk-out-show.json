@@ -1,0 +1,76 @@
+{
+  "contract": 1,
+  "order": "01950000-0000-7000-8000-000000000c08",
+  "kind": "keynote.talk",
+  "brief": {
+    "title": "Full-arc keynote from walk-in to walk-out",
+    "summary": "Complete show rundown covering walk-in, opening, interlude, reveal, close, and walk-out.",
+    "speaker": "Ada",
+    "segments": [
+      {
+        "id": "walk-in",
+        "title": "Doors open ambience",
+        "role": "walk-in",
+        "lengthSeconds": 30,
+        "handoff": "auto-follow",
+        "framing": "off-camera",
+        "screen": "slides",
+        "slideId": "holding-slide"
+      },
+      {
+        "id": "opening",
+        "title": "Setting the stage",
+        "role": "opening",
+        "lengthSeconds": 60,
+        "preWaitSeconds": 2,
+        "handoff": "wait-cue",
+        "screen": "off"
+      },
+      {
+        "id": "interlude",
+        "title": "Stage reset breath",
+        "role": "interlude",
+        "lengthSeconds": 10,
+        "handoff": "auto-follow",
+        "framing": "off-camera",
+        "screen": "off"
+      },
+      {
+        "id": "reveal",
+        "title": "Unveiling the mark timeline",
+        "role": "reveal",
+        "lengthSeconds": 90,
+        "handoff": "wait-cue",
+        "screen": "slides",
+        "intensity": "peak",
+        "slideId": "reveal-slide"
+      },
+      {
+        "id": "close",
+        "title": "Closing remark",
+        "role": "close",
+        "lengthSeconds": 45,
+        "handoff": "auto-follow",
+        "screen": "slides",
+        "intensity": "falling",
+        "slideId": "close-slide"
+      },
+      {
+        "id": "walk-out",
+        "title": "Exit atmosphere",
+        "role": "walk-out",
+        "lengthSeconds": 30,
+        "framing": "off-camera",
+        "screen": "slides",
+        "slideId": "exit-slide"
+      }
+    ],
+    "rights": {
+      "holder": "House",
+      "license": "CC-BY-4.0",
+      "territories": ["001"],
+      "audience": "general"
+    }
+  },
+  "requestedAt": "2026-12-28T10:35:00.000Z[UTC]"
+}
