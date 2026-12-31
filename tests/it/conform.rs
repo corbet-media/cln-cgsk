@@ -214,15 +214,34 @@ fn kitchen_invented_second_tool_and_cgsk_own_binary_work() {
         assert!(out_dir.join("timeline.json").is_file());
         assert!(out_dir.join("result.json").is_file());
 
+        // A link further up belongs to whoever runs the tool (a linked TMPDIR): the build is made.
         let link_plan_dir = cli_dir.join("link-plan-dir");
         std::os::unix::fs::symlink(&real_sub, &link_plan_dir).unwrap();
-        let sym_plan = Command::new(own_bin)
+        let through = Command::new(own_bin)
             .args([
                 "build",
                 "--plan",
                 link_plan_dir.join("plan.json").to_str().unwrap(),
                 "--out",
-                cli_dir.join("out2").to_str().unwrap(),
+                link_plan_dir.join("out2").to_str().unwrap(),
+            ])
+            .output()
+            .unwrap();
+        assert!(
+            through.status.success(),
+            "cgsk-own build through a linked folder failed: {}",
+            String::from_utf8_lossy(&through.stderr)
+        );
+
+        let link_plan = cli_dir.join("link-plan.json");
+        std::os::unix::fs::symlink(&plan_path, &link_plan).unwrap();
+        let sym_plan = Command::new(own_bin)
+            .args([
+                "build",
+                "--plan",
+                link_plan.to_str().unwrap(),
+                "--out",
+                cli_dir.join("out4").to_str().unwrap(),
             ])
             .output()
             .unwrap();
