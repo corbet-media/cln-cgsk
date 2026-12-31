@@ -6,6 +6,7 @@ use cgs::reason::ReasonCode;
 
 use crate::plan::{TimelinePlan, find_matching_part};
 use crate::style::ResolvedKeynoteStyle;
+use cgs::noun::cdsq_answer as ans;
 
 pub const CHECKS: [(&str, ReasonCode); 9] = [
     ("k.format", ReasonCode::Format),
@@ -18,14 +19,6 @@ pub const CHECKS: [(&str, ReasonCode); 9] = [
     ("k.tone_prefer_words", ReasonCode::OffStyle),
     ("k.tone_heading_case", ReasonCode::Type),
 ];
-
-fn ans(category: &str, field: &str, measure: &str) -> CdsqAnswer {
-    CdsqAnswer {
-        category: category.to_owned(),
-        field: field.to_owned(),
-        measure: Some(measure.to_owned()),
-    }
-}
 
 fn tone_cdsq_id(id: &str) -> Option<&'static str> {
     match id {
@@ -71,14 +64,7 @@ pub fn cdsq_answers(id: &str) -> Vec<CdsqAnswer> {
 }
 
 pub fn declared() -> Vec<CheckDecl> {
-    CHECKS
-        .iter()
-        .map(|&(id, code)| CheckDecl {
-            id: id.to_owned(),
-            code,
-            answers: cdsq_answers(id),
-        })
-        .collect()
+    cgs::noun::declared_checks(&CHECKS, cdsq_answers)
 }
 
 struct KCheck(&'static str, ReasonCode);
@@ -253,14 +239,6 @@ fn check_tone(
     }
 }
 
-fn faults_or_pass(faults: Vec<Fault>) -> Finding {
-    if faults.is_empty() {
-        Finding::Pass
-    } else {
-        Finding::Faults(faults)
-    }
-}
-
 fn check_format(made: &Made) -> Finding {
     let plan = match extract_timeline(made) {
         Ok(p) => p,
@@ -326,7 +304,7 @@ fn check_format(made: &Made) -> Finding {
             }
         }
     }
-    faults_or_pass(faults)
+    Finding::from_faults(faults)
 }
 
 fn check_marks(made: &Made, make: &Make<'_>) -> Finding {
@@ -400,7 +378,7 @@ fn check_marks(made: &Made, make: &Make<'_>) -> Finding {
             }
         }
     }
-    faults_or_pass(faults)
+    Finding::from_faults(faults)
 }
 
 fn entry_has_field(make: &Make<'_>, cat: &str, field: &str) -> bool {
@@ -554,7 +532,7 @@ fn check_timing(made: &Made, make: &Make<'_>, style: &ResolvedKeynoteStyle) -> F
             note: "timing field omitted by tool uses.less_far".to_owned(),
         };
     }
-    faults_or_pass(faults)
+    Finding::from_faults(faults)
 }
 
 fn check_outline_size(made: &Made, make: &Make<'_>, style: &ResolvedKeynoteStyle) -> Finding {
@@ -676,7 +654,7 @@ fn check_outline_size(made: &Made, make: &Make<'_>, style: &ResolvedKeynoteStyle
             note: "outline budget field omitted by tool uses.less_far".to_owned(),
         };
     }
-    faults_or_pass(faults)
+    Finding::from_faults(faults)
 }
 
 fn check_brand_text(made: &Made, make: &Make<'_>, style: &ResolvedKeynoteStyle) -> Finding {
@@ -742,7 +720,7 @@ fn check_brand_text(made: &Made, make: &Make<'_>, style: &ResolvedKeynoteStyle) 
             note: "brand field omitted by tool uses.less_far".to_owned(),
         };
     }
-    faults_or_pass(faults)
+    Finding::from_faults(faults)
 }
 
 fn check_deck_budget(made: &Made, make: &Make<'_>, style: &ResolvedKeynoteStyle) -> Finding {
@@ -826,5 +804,5 @@ fn check_deck_budget(made: &Made, make: &Make<'_>, style: &ResolvedKeynoteStyle)
             note: "deck budget field omitted by tool uses.less_far".to_owned(),
         };
     }
-    faults_or_pass(faults)
+    Finding::from_faults(faults)
 }

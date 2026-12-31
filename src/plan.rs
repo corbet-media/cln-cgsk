@@ -880,18 +880,6 @@ fn collect_inputs(inputs: &BTreeMap<String, Vec<InputBlob>>) -> Vec<PlanInput> {
     out
 }
 
-fn ensure_rights(brief_map: &mut Map<String, Value>, rights: &BriefRights) {
-    if !brief_map.contains_key("rights") {
-        let r = json!({
-            "holder": rights.holder,
-            "license": rights.license,
-            "territories": rights.territories,
-            "audience": rights.audience,
-        });
-        brief_map.insert("rights".to_owned(), r);
-    }
-}
-
 fn build_part_order(
     make: &Make<'_>,
     kind: &str,
@@ -901,7 +889,7 @@ fn build_part_order(
     mut brief_map: Map<String, Value>,
     rights: &BriefRights,
 ) -> Result<PartOrder> {
-    ensure_rights(&mut brief_map, rights);
+    rights.hand_down(&mut brief_map);
 
     let mut po = PartOrder::new(&spec.role, kind).with_brief(brief_map);
 
